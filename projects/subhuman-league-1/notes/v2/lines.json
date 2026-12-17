@@ -1,0 +1,19 @@
+{"preset": "high", "lang": "a", "ref": "voices/adam_high_ref.wav", "ex": 0.6, "cfg": 0.5, "temp": 0.8, "takes": 2,
+ "lines": [
+  {"id": "A01", "text": "In this world, one percent of people are born with superpowers."},
+  {"id": "A02", "text": "But their powers make them weaker than a house cat."},
+  {"id": "A03", "text": "Nobody told them that."},
+  {"id": "A04", "text": "Meet Lord Havoc, the most feared villain in the city."},
+  {"id": "A05", "text": "His power? Anti-strength. He can't lift anything heavier than a wet napkin."},
+  {"id": "A06", "text": "And tonight, he's robbing the corner store."},
+  {"id": "A07", "ref": "voices/havoc_ref.wav", "text": "Forbidden technique... Hundred-Ton Grip!", "ex": 0.8, "cfg": 0.4, "takes": 3},
+  {"id": "A08", "text": "Three minutes of pure agony later, he finally lifts the dollar."},
+  {"id": "A10", "text": "And immediately throws out his back."},
+  {"id": "A11", "ref": "voices/havoc_ref.wav", "text": "Ha ha ha ha ha! Ow. Ow, ow, ow.", "ex": 0.8, "cfg": 0.4, "takes": 3},
+  {"id": "A12", "text": "But then, the automatic doors slide open."},
+  {"id": "A13", "text": "It's the city's number one hero. Velocity!"},
+  {"id": "A14", "ref": "voices/velocity_ref.wav", "text": "Hyper... Sonic... Dash!", "ex": 0.8, "cfg": 0.4, "takes": 3},
+  {"id": "A15", "text": "His power? Anti-speed. At full sprint, he moves about two inches a minute."},
+  {"id": "A17", "text": "Havoc is trapped. Unless he just... walks around him."},
+  {"id": "A19", "text": "Part two."}
+ ]}

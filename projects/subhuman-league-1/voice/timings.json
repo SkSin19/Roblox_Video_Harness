@@ -1,0 +1,664 @@
+{
+ "A01": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": "this",
+   "start": 0.1,
+   "end": 0.22
+  },
+  {
+   "word": "world",
+   "start": 0.22,
+   "end": 0.6
+  },
+  {
+   "word": "1%",
+   "start": 1.02,
+   "end": 1.12
+  },
+  {
+   "word": "of",
+   "start": 1.38,
+   "end": 1.52
+  },
+  {
+   "word": "people",
+   "start": 1.52,
+   "end": 1.7
+  },
+  {
+   "word": "are",
+   "start": 1.7,
+   "end": 1.88
+  },
+  {
+   "word": "born",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "word": "with",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": "superpowers",
+   "start": 2.26,
+   "end": 2.78
+  }
+ ],
+ "A02": [
+  {
+   "word": "but",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "their",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "powers",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "word": "make",
+   "start": 0.8,
+   "end": 1.06
+  },
+  {
+   "word": "them",
+   "start": 1.06,
+   "end": 1.28
+  },
+  {
+   "word": "weaker",
+   "start": 1.28,
+   "end": 1.48
+  },
+  {
+   "word": "than",
+   "start": 1.48,
+   "end": 1.72
+  },
+  {
+   "word": "a",
+   "start": 1.72,
+   "end": 1.84
+  },
+  {
+   "word": "house",
+   "start": 1.84,
+   "end": 2.06
+  },
+  {
+   "word": "cat",
+   "start": 2.06,
+   "end": 2.26
+  }
+ ],
+ "A03": [
+  {
+   "word": "Nobody",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "told",
+   "start": 0.22,
+   "end": 0.5
+  },
+  {
+   "word": "him",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "word": "that",
+   "start": 0.68,
+   "end": 0.9
+  }
+ ],
+ "A04": [
+  {
+   "word": "Meet",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "Lord",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "word": "Havoc",
+   "start": 0.42,
+   "end": 0.84
+  },
+  {
+   "word": "the",
+   "start": 1.02,
+   "end": 1.06
+  },
+  {
+   "word": "most",
+   "start": 1.06,
+   "end": 1.22
+  },
+  {
+   "word": "feared",
+   "start": 1.22,
+   "end": 1.52
+  },
+  {
+   "word": "villain",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "word": "in",
+   "start": 1.78,
+   "end": 1.98
+  },
+  {
+   "word": "the",
+   "start": 1.98,
+   "end": 2.08
+  },
+  {
+   "word": "city",
+   "start": 2.08,
+   "end": 2.3
+  }
+ ],
+ "A05": [
+  {
+   "word": "his",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "power",
+   "start": 0.16,
+   "end": 0.56
+  },
+  {
+   "word": "anti",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "word": "strength",
+   "start": 1.2,
+   "end": 1.58
+  },
+  {
+   "word": "he",
+   "start": 2.1,
+   "end": 2.24
+  },
+  {
+   "word": "can't",
+   "start": 2.24,
+   "end": 2.62
+  },
+  {
+   "word": "lift",
+   "start": 2.62,
+   "end": 2.62
+  },
+  {
+   "word": "anything",
+   "start": 2.62,
+   "end": 2.9
+  },
+  {
+   "word": "heavier",
+   "start": 2.9,
+   "end": 3.26
+  },
+  {
+   "word": "than",
+   "start": 3.26,
+   "end": 3.5
+  },
+  {
+   "word": "a",
+   "start": 3.5,
+   "end": 3.6
+  },
+  {
+   "word": "wet",
+   "start": 3.6,
+   "end": 3.74
+  },
+  {
+   "word": "napkin",
+   "start": 3.74,
+   "end": 4.18
+  }
+ ],
+ "A06": [
+  {
+   "word": "And",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "tonight",
+   "start": 0.12,
+   "end": 0.48
+  },
+  {
+   "word": "he's",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": "robbing",
+   "start": 0.8,
+   "end": 1.06
+  },
+  {
+   "word": "the",
+   "start": 1.06,
+   "end": 1.24
+  },
+  {
+   "word": "corner",
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "word": "store",
+   "start": 1.46,
+   "end": 1.76
+  }
+ ],
+ "A07": [
+  {
+   "word": "forbidden",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": "technique",
+   "start": 0.48,
+   "end": 1.1
+  },
+  {
+   "word": "100",
+   "start": 1.48,
+   "end": 1.7
+  },
+  {
+   "word": "ton",
+   "start": 1.7,
+   "end": 1.92
+  },
+  {
+   "word": "grip",
+   "start": 1.92,
+   "end": 2.32
+  }
+ ],
+ "A08": [
+  {
+   "word": "three",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "minutes",
+   "start": 0.18,
+   "end": 0.44
+  },
+  {
+   "word": "of",
+   "start": 0.44,
+   "end": 0.62
+  },
+  {
+   "word": "pure",
+   "start": 0.62,
+   "end": 0.94
+  },
+  {
+   "word": "agony",
+   "start": 0.94,
+   "end": 1.32
+  },
+  {
+   "word": "later",
+   "start": 1.32,
+   "end": 1.7
+  },
+  {
+   "word": "he",
+   "start": 1.94,
+   "end": 2.1
+  },
+  {
+   "word": "finally",
+   "start": 2.1,
+   "end": 2.5
+  },
+  {
+   "word": "lifts",
+   "start": 2.5,
+   "end": 2.82
+  },
+  {
+   "word": "the",
+   "start": 2.82,
+   "end": 2.98
+  },
+  {
+   "word": "dollar",
+   "start": 2.98,
+   "end": 3.18
+  }
+ ],
+ "A10": [
+  {
+   "word": "and",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "immediately",
+   "start": 0.12,
+   "end": 0.48
+  },
+  {
+   "word": "throws",
+   "start": 0.48,
+   "end": 0.84
+  },
+  {
+   "word": "out",
+   "start": 0.84,
+   "end": 1.08
+  },
+  {
+   "word": "his",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "word": "back",
+   "start": 1.24,
+   "end": 1.5
+  }
+ ],
+ "A11": [
+  {
+   "word": "Ha",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": "ha",
+   "start": 0.48,
+   "end": 0.48
+  },
+  {
+   "word": "ha",
+   "start": 0.66,
+   "end": 0.82
+  },
+  {
+   "word": "ow",
+   "start": 1.0,
+   "end": 1.48
+  },
+  {
+   "word": "ow",
+   "start": 2.18,
+   "end": 2.2
+  },
+  {
+   "word": "ow",
+   "start": 2.54,
+   "end": 2.8
+  },
+  {
+   "word": "ow",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "word": "ow",
+   "start": 3.2,
+   "end": 3.36
+  }
+ ],
+ "A12": [
+  {
+   "word": "But",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": "then",
+   "start": 0.1,
+   "end": 0.36
+  },
+  {
+   "word": "the",
+   "start": 0.6,
+   "end": 0.74
+  },
+  {
+   "word": "automatic",
+   "start": 0.74,
+   "end": 1.0
+  },
+  {
+   "word": "doors",
+   "start": 1.0,
+   "end": 1.32
+  },
+  {
+   "word": "slide",
+   "start": 1.32,
+   "end": 1.66
+  },
+  {
+   "word": "open",
+   "start": 1.66,
+   "end": 1.94
+  }
+ ],
+ "A13": [
+  {
+   "word": "It's",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "the",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "word": "city's",
+   "start": 0.34,
+   "end": 0.72
+  },
+  {
+   "word": "number",
+   "start": 0.72,
+   "end": 0.86
+  },
+  {
+   "word": "one",
+   "start": 0.86,
+   "end": 1.24
+  },
+  {
+   "word": "hero",
+   "start": 1.24,
+   "end": 1.62
+  },
+  {
+   "word": "Velocity",
+   "start": 2.0,
+   "end": 2.28
+  }
+ ],
+ "A14": [
+  {
+   "word": "Hyper",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": "Sonic",
+   "start": 0.36,
+   "end": 1.0
+  },
+  {
+   "word": "Dash",
+   "start": 1.0,
+   "end": 1.5
+  }
+ ],
+ "A15": [
+  {
+   "word": "His",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": "power",
+   "start": 0.12,
+   "end": 0.44
+  },
+  {
+   "word": "Anti",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "word": "speed",
+   "start": 0.96,
+   "end": 1.32
+  },
+  {
+   "word": "At",
+   "start": 1.66,
+   "end": 1.74
+  },
+  {
+   "word": "full",
+   "start": 1.74,
+   "end": 1.9
+  },
+  {
+   "word": "sprint",
+   "start": 1.9,
+   "end": 2.12
+  },
+  {
+   "word": "he",
+   "start": 2.24,
+   "end": 2.26
+  },
+  {
+   "word": "moves",
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "word": "about",
+   "start": 2.44,
+   "end": 2.68
+  },
+  {
+   "word": "two",
+   "start": 2.68,
+   "end": 2.84
+  },
+  {
+   "word": "inches",
+   "start": 2.84,
+   "end": 3.02
+  },
+  {
+   "word": "a",
+   "start": 3.02,
+   "end": 3.16
+  },
+  {
+   "word": "minute",
+   "start": 3.16,
+   "end": 3.3
+  }
+ ],
+ "A17": [
+  {
+   "word": "Havoc",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": "is",
+   "start": 0.32,
+   "end": 0.46
+  },
+  {
+   "word": "trapped",
+   "start": 0.46,
+   "end": 0.82
+  },
+  {
+   "word": "unless",
+   "start": 1.7,
+   "end": 1.72
+  },
+  {
+   "word": "he",
+   "start": 1.72,
+   "end": 1.9
+  },
+  {
+   "word": "just",
+   "start": 1.9,
+   "end": 2.18
+  },
+  {
+   "word": "walks",
+   "start": 2.18,
+   "end": 2.74
+  },
+  {
+   "word": "around",
+   "start": 2.74,
+   "end": 3.08
+  },
+  {
+   "word": "him",
+   "start": 3.08,
+   "end": 3.32
+  }
+ ],
+ "A19": [
+  {
+   "word": "Part",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "2",
+   "start": 0.44,
+   "end": 0.76
+  }
+ ]
+}

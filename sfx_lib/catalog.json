@@ -1,0 +1,83 @@
+{
+ "_how": "Real recorded sounds from the Roblox Creator Store (free). Re-record with roblox/core/SfxRecorder.lua + tools/sfx_cut.py. Search: search_asset(query, Audio, creator_store); prefer ProSoundEffects.",
+ "sounds": {
+  "slam": {
+   "id": 9116632786,
+   "desc": "metal gate / heavy door slam"
+  },
+  "bell": {
+   "id": 87058958593472,
+   "desc": "single bright bell"
+  },
+  "walla": {
+   "id": 9117242350,
+   "desc": "crowd murmur loop (party, tavern)"
+  },
+  "fall": {
+   "id": 9113480915,
+   "desc": "body fall thud"
+  },
+  "fall2": {
+   "id": 9113477069,
+   "desc": "second body fall"
+  },
+  "weld": {
+   "id": 9119380766,
+   "desc": "welding / arc sparks"
+  },
+  "wagon": {
+   "id": 9112892135,
+   "desc": "wooden cart wheels"
+  },
+  "steps": {
+   "id": 6362185620,
+   "desc": "footsteps on stone"
+  },
+  "eerie": {
+   "id": 9112775624,
+   "desc": "eerie tonal bed loop"
+  },
+  "boom": {
+   "id": 1837830314,
+   "desc": "deep cinematic boom"
+  },
+  "gclock": {
+   "id": 108664309636345,
+   "desc": "grandfather clock chime"
+  },
+  "toll": {
+   "id": 9113804436,
+   "desc": "death bell toll"
+  },
+  "west": {
+   "id": 1894010197,
+   "desc": "(alt bell, unused)"
+  }
+ },
+ "synth_in_editor": [
+  "whoosh",
+  "riser",
+  "heart",
+  "stinger",
+  "pop",
+  "ding",
+  "drone (bed)",
+  "wind (bed)",
+  "tick (line flag)",
+  "music (waltz if no music.wav)"
+ ],
+ "search_tips": {
+  "door": "door slam wood / door creak",
+  "glass": "glass shatter / glass break",
+  "cough": "cough male",
+  "knife": "sword unsheathe / knife stab",
+  "candle": "candle blow out / match",
+  "scream": "scream male distant",
+  "thunder": "thunder crack",
+  "rain": "rain loop",
+  "fire": "fire crackle loop",
+  "heartbeat": "heartbeat",
+  "whispers": "ghost whisper",
+  "comedy": "cartoon boing / pop"
+ }
+}

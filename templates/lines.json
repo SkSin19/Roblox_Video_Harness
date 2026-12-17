@@ -1,0 +1,5 @@
+{"ref": "voices/michael_ref.wav", "ex": 0.55, "cfg": 0.45, "temp": 0.75, "takes": 1,
+ "lines": [
+  {"id": "R01", "text": "First hook line.", "ex": 0.6, "cfg": 0.35, "takes": 2},
+  {"id": "R02", "text": "The twist word.", "ex": 0.8, "cfg": 0.25, "tempo": 0.82, "takes": 2}
+ ]}

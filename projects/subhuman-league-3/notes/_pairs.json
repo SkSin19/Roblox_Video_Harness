@@ -1,0 +1,1 @@
+[["local ang = rad(-120 + 220 * D.ease(D.seg(t, 0, k.dur)))\n\t\tlocal c = Q(-4.6, OUT, 2.5)", "local ang = rad(160 + 90 * D.ease(D.seg(t, 0, k.dur)))\n\t\tlocal c = Q(-4.6, OUT, 2.5)"], ["holdIn(P3.Drink, ca.RightHand, CFrame.new(0, 0.1, -0.3))", "P3.Drink:PivotTo(CFrame.new(ca.Head.Position + V3(-0.5, -0.9 + 0.45 * sip, 1.0 - 0.3 * sip)))"]]

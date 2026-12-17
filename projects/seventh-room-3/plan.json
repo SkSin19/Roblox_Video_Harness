@@ -1,0 +1,787 @@
+{
+ "format": "short",
+ "tag": "THE SEVENTH ROOM · PART 3",
+ "end_title": [
+  "THE END",
+  "THE SEVENTH ROOM"
+ ],
+ "grade": "horror",
+ "vignette": 0.55,
+ "grain": 4.5,
+ "voice_fx": "narrator",
+ "caption": {
+  "size": 82,
+  "color": [
+   255,
+   255,
+   255
+  ],
+  "stroke": 9,
+  "y": 1290,
+  "max_words": 3,
+  "uppercase": true,
+  "emph_scale": 1.22,
+  "emph_color": null
+ },
+ "beds": {
+  "eerie": 0.2,
+  "drone": 0.06,
+  "wind": 0.08
+ },
+ "layers": {
+  "walla": 0.18
+ },
+ "safe_x": 140,
+ "duck": {
+  "fx_over_voice_db": 6,
+  "max_cut_db": 12,
+  "attack": 0.08,
+  "release": 0.45
+ },
+ "exterior": [
+  "T18",
+  "T19",
+  "T20",
+  "T20b"
+ ],
+ "lines": [
+  {
+   "id": "R01",
+   "pause": 0.3,
+   "shots": [
+    [
+     "T01",
+     null
+    ]
+   ],
+   "emph": [
+    "death"
+   ],
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.5
+    ]
+   ],
+   "tick": true
+  },
+  {
+   "id": "R02",
+   "pause": 0.4,
+   "shots": [
+    [
+     "T02",
+     null
+    ]
+   ],
+   "emph": [
+    "clock"
+   ],
+   "sfx": [
+    [
+     "heart",
+     "clock",
+     0,
+     0.6
+    ]
+   ],
+   "tick": true
+  },
+  {
+   "id": "R03",
+   "pause": 0.3,
+   "shots": [
+    [
+     "T03",
+     null
+    ]
+   ],
+   "emph": [
+    "dagger"
+   ],
+   "sfx": [
+    [
+     "shing",
+     "dagger",
+     -0.15,
+     0.9
+    ]
+   ],
+   "tick": true
+  },
+  {
+   "id": "R04a",
+   "pause": 0.35,
+   "shots": [
+    [
+     "T04",
+     null
+    ]
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "riser",
+     "end",
+     -0.2,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R04b",
+   "pause": 0.25,
+   "shots": [
+    [
+     "T04@0.97",
+     null
+    ]
+   ],
+   "emph": [
+    "turned"
+   ],
+   "layer": [
+    [
+     "beds",
+     "off",
+     "around",
+     0.2
+    ],
+    [
+     "beds",
+     "on",
+     "end",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "R05",
+   "pause": 0.2,
+   "shots": [
+    [
+     "T05",
+     null
+    ]
+   ],
+   "emph": [
+    "screamed"
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "screamed",
+     0,
+     1.0
+    ]
+   ],
+   "flash": "screamed"
+  },
+  {
+   "id": "R06a",
+   "pause": 0.15,
+   "shots": [
+    [
+     "T06",
+     null
+    ]
+   ],
+   "emph": [
+    "fell"
+   ],
+   "sfx": [
+    [
+     "clatter",
+     "fell",
+     0.05,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R06b",
+   "pause": 0.35,
+   "shots": [
+    [
+     "T06b",
+     null
+    ]
+   ],
+   "emph": [
+    "he"
+   ],
+   "sfx": [
+    [
+     "fall",
+     "he",
+     0,
+     1.0
+    ]
+   ],
+   "shake": "he"
+  },
+  {
+   "id": "R07",
+   "pause": 0.45,
+   "shots": [
+    [
+     "T07",
+     null
+    ]
+   ],
+   "emph": [
+    "dead"
+   ]
+  },
+  {
+   "id": "R08a",
+   "pause": 0.1,
+   "shots": [
+    [
+     "T08",
+     null
+    ]
+   ],
+   "emph": [
+    "rushed"
+   ],
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.9
+    ]
+   ],
+   "layer": [
+    [
+     "walla",
+     "on",
+     0,
+     -0.2
+    ]
+   ]
+  },
+  {
+   "id": "R08b",
+   "pause": 0.2,
+   "shots": [
+    [
+     "T08@1.64",
+     null
+    ]
+   ],
+   "emph": [
+    "dozens"
+   ]
+  },
+  {
+   "id": "R09a",
+   "pause": 0.1,
+   "shots": [
+    [
+     "T09",
+     null
+    ]
+   ],
+   "emph": [
+    "grabbed"
+   ],
+   "sfx": [
+    [
+     "rip",
+     "grabbed",
+     0.05,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R09b",
+   "pause": 0.25,
+   "shots": [
+    [
+     "T09b",
+     null
+    ]
+   ],
+   "emph": [
+    "mask"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "ripped",
+     0,
+     0.8
+    ],
+    [
+     "rip",
+     "ripped",
+     0.05,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R10a",
+   "pause": 0.8,
+   "shots": [
+    [
+     "T10",
+     null
+    ]
+   ],
+   "emph": [
+    "underneath"
+   ],
+   "layer": [
+    [
+     "walla",
+     "off",
+     "underneath",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "R10b",
+   "pause": 0.45,
+   "shots": [
+    [
+     "T10b",
+     null
+    ]
+   ],
+   "emph": [
+    "nothing"
+   ],
+   "sfx": [
+    [
+     "boom",
+     "nothing",
+     0.1,
+     0.8
+    ]
+   ],
+   "shake": "nothing"
+  },
+  {
+   "id": "R11a",
+   "pause": 0.1,
+   "shots": [
+    [
+     "T11",
+     null
+    ]
+   ],
+   "emph": [
+    "face",
+    "body"
+   ]
+  },
+  {
+   "id": "R11b",
+   "pause": 0.35,
+   "shots": [
+    [
+     "T11@1.56",
+     null
+    ]
+   ],
+   "emph": [
+    "empty"
+   ]
+  },
+  {
+   "id": "R12a",
+   "pause": 0.2,
+   "shots": [
+    [
+     "T12",
+     null
+    ]
+   ],
+   "emph": [
+    "never"
+   ],
+   "sfx": [
+    [
+     "heart",
+     0,
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R12b",
+   "pause": 0.5,
+   "shots": [
+    [
+     "T12b",
+     null
+    ]
+   ],
+   "emph": [
+    "red",
+    "death"
+   ],
+   "sfx": [
+    [
+     "toll",
+     "death",
+     0,
+     1.0
+    ]
+   ],
+   "flash": "death"
+  },
+  {
+   "id": "R13",
+   "pause": 0.3,
+   "shots": [
+    [
+     "T13",
+     null
+    ]
+   ],
+   "emph": [
+    "bleed"
+   ],
+   "sfx": [
+    [
+     "cough",
+     "bleed",
+     0.1,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R14a",
+   "pause": 0.1,
+   "shots": [
+    [
+     "T14_6",
+     null
+    ]
+   ],
+   "emph": [
+    "violet"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.1,
+     0.4
+    ],
+    [
+     "fall",
+     "end",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R14b",
+   "pause": 0.1,
+   "shots": [
+    [
+     "T14_5",
+     null
+    ]
+   ],
+   "emph": [
+    "white"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.1,
+     0.4
+    ],
+    [
+     "fall2",
+     "end",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R14c",
+   "pause": 0.15,
+   "shots": [
+    [
+     "T14_4",
+     null
+    ]
+   ],
+   "emph": [
+    "orange"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.1,
+     0.4
+    ],
+    [
+     "fall",
+     "end",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R14d",
+   "pause": 0.4,
+   "shots": [
+    [
+     "T14b",
+     null
+    ]
+   ],
+   "emph": [
+    "fell"
+   ],
+   "sfx": [
+    [
+     "boom",
+     "fell",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "R15a",
+   "pause": 0.2,
+   "shots": [
+    [
+     "T15",
+     null
+    ]
+   ],
+   "emph": [
+    "music"
+   ]
+  },
+  {
+   "id": "R15b",
+   "pause": 0.3,
+   "shots": [
+    [
+     "T15@1.32",
+     null
+    ]
+   ]
+  },
+  {
+   "id": "R15c",
+   "pause": 0.4,
+   "shots": [
+    [
+     "T15@3.26",
+     null
+    ]
+   ],
+   "emph": [
+    "forever"
+   ]
+  },
+  {
+   "id": "R16",
+   "pause": 0.3,
+   "shots": [
+    [
+     "T16",
+     null
+    ]
+   ],
+   "emph": [
+    "out"
+   ],
+   "sfx": [
+    [
+     "candle",
+     "one",
+     0.3,
+     0.6
+    ],
+    [
+     "candle",
+     "candles",
+     0,
+     0.6
+    ],
+    [
+     "candle",
+     "out",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R17a",
+   "pause": 0.25,
+   "shots": [
+    [
+     "T17",
+     null
+    ]
+   ],
+   "tick": true
+  },
+  {
+   "id": "R17b",
+   "pause": 0.9,
+   "shots": [
+    [
+     "T17b",
+     null
+    ]
+   ],
+   "emph": [
+    "stopped"
+   ],
+   "sfx": [
+    [
+     "gclock",
+     "stopped",
+     -0.25,
+     0.7
+    ]
+   ],
+   "layer": [
+    [
+     "beds",
+     "off",
+     "stopped",
+     0.05
+    ]
+   ]
+  },
+  {
+   "id": "R18",
+   "pause": 0.2,
+   "shots": [
+    [
+     "T18",
+     null
+    ]
+   ],
+   "emph": [
+    "dawn"
+   ],
+   "layer": [
+    [
+     "beds",
+     "on",
+     0,
+     -0.3
+    ]
+   ],
+   "sfx": [
+    [
+     "fall",
+     "end",
+     -0.6,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "R19a",
+   "pause": 0.15,
+   "shots": [
+    [
+     "T19",
+     null
+    ]
+   ],
+   "emph": [
+    "only"
+   ],
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "R19b",
+   "pause": 0.6,
+   "shots": [
+    [
+     "T19@1.73",
+     null
+    ]
+   ],
+   "emph": [
+    "touched"
+   ]
+  },
+  {
+   "id": "R20a",
+   "pause": 0.25,
+   "shots": [
+    [
+     "T20",
+     null
+    ]
+   ],
+   "emph": [
+    "count"
+   ]
+  },
+  {
+   "id": "R20b",
+   "pause": 0.7,
+   "shots": [
+    [
+     "T20b",
+     null
+    ]
+   ],
+   "emph": [
+    "again"
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "again",
+     0,
+     1.0
+    ]
+   ],
+   "flash": "again"
+  },
+  {
+   "id": "R21",
+   "pause": 1.6,
+   "shots": [],
+   "end_card": true,
+   "sfx": [
+    [
+     "toll",
+     0,
+     0,
+     0.8
+    ]
+   ]
+  }
+ ]
+}

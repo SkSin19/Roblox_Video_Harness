@@ -1,0 +1,16 @@
+# Rendered and recorded media in projects (final videos, takes, voice renders, thumbnails)
+projects/**/*.mp4
+projects/**/*.mov
+projects/**/*.wav
+projects/**/*.mp3
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/*/out/
+projects/*/takes/
+
+# Python and OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

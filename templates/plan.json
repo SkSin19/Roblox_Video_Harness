@@ -1,0 +1,19 @@
+{
+ "format": "short",
+ "tag": "{{TITLE}}",
+ "end_title": ["PART 2", "{{TITLE}}"],
+ "grade": "horror",
+ "vignette": 0.5,
+ "grain": 4.5,
+ "voice_fx": "narrator",
+ "caption": {"size": 82, "color": [255, 255, 255], "stroke": 9, "y": 1290, "max_words": 3, "uppercase": true, "emph_scale": 1.22, "emph_color": null},
+ "beds": {"eerie": 0.22, "drone": 0.05, "wind": 0.08},
+ "layers": {"walla": 0.16, "music": 0.15},
+ "safe_x": 140,
+ "duck": {"under_voice_db": 4, "fx_over_voice_db": 6, "max_cut_db": 12, "attack": 0.08, "release": 0.45},
+ "exterior": ["S01"],
+ "lines": [
+  {"id": "R01", "shots": [["S01", null]], "pause": 0.4, "emph": [], "sfx": [["boom", "end", -0.1, 1.0]], "shake": "end"},
+  {"id": "R02", "shots": [["S02", null]], "pause": 0.6, "emph": [], "sfx": [], "end_card": true}
+ ]
+}

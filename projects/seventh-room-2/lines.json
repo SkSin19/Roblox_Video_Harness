@@ -1,0 +1,294 @@
+{
+ "ref": "voices/michael_ref.wav",
+ "ex": 0.55,
+ "cfg": 0.45,
+ "temp": 0.75,
+ "takes": 2,
+ "lines": [
+  {
+   "id": "R01",
+   "text": "The gates were welded shut.",
+   "ex": 0.65,
+   "cfg": 0.35,
+   "tempo": 0.92
+  },
+  {
+   "id": "R02",
+   "text": "So who was guest number one thousand and one?",
+   "ex": 0.7,
+   "cfg": 0.35,
+   "tempo": 0.95,
+   "takes": 3
+  },
+  {
+   "id": "R03",
+   "text": "He was taller than anyone in the room.",
+   "ex": 0.55,
+   "cfg": 0.4
+  },
+  {
+   "id": "R04",
+   "text": "Dressed in burial clothes.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.92
+  },
+  {
+   "id": "R05",
+   "text": "His mask was the face of a corpse.",
+   "ex": 0.65,
+   "cfg": 0.3,
+   "tempo": 0.9
+  },
+  {
+   "id": "R06a",
+   "text": "And it was spattered,",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.92
+  },
+  {
+   "id": "R06b",
+   "text": "with red.",
+   "ex": 0.8,
+   "cfg": 0.25,
+   "tempo": 0.82,
+   "takes": 3
+  },
+  {
+   "id": "R07a",
+   "text": "The musicians had seen him.",
+   "ex": 0.6,
+   "cfg": 0.4,
+   "tempo": 0.92,
+   "takes": 3
+  },
+  {
+   "id": "R07",
+   "text": "The music died.",
+   "ex": 0.7,
+   "cfg": 0.3,
+   "tempo": 0.88
+  },
+  {
+   "id": "R08",
+   "text": "Someone dropped a glass.",
+   "ex": 0.55,
+   "cfg": 0.4
+  },
+  {
+   "id": "R09",
+   "text": "Every guest knew what that red meant.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.95
+  },
+  {
+   "id": "R10",
+   "text": "The prince went pale.",
+   "ex": 0.6,
+   "cfg": 0.4
+  },
+  {
+   "id": "R10b",
+   "text": "Then purple, with rage.",
+   "ex": 0.75,
+   "cfg": 0.35
+  },
+  {
+   "id": "R11",
+   "text": "Who dares? he screamed.",
+   "ex": 0.95,
+   "cfg": 0.3,
+   "takes": 3
+  },
+  {
+   "id": "R12",
+   "text": "Grab him! Rip off that mask!",
+   "ex": 0.95,
+   "cfg": 0.35,
+   "takes": 3
+  },
+  {
+   "id": "R13",
+   "text": "A thousand people.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.9
+  },
+  {
+   "id": "R13b",
+   "text": "Nobody moved.",
+   "ex": 0.8,
+   "cfg": 0.25,
+   "tempo": 0.82,
+   "takes": 3
+  },
+  {
+   "id": "R13c",
+   "text": "Nobody dared.",
+   "ex": 0.8,
+   "cfg": 0.25,
+   "tempo": 0.82,
+   "takes": 3
+  },
+  {
+   "id": "R14",
+   "text": "Because the stranger was already walking.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.95
+  },
+  {
+   "id": "R15a",
+   "text": "Slowly.",
+   "ex": 0.6,
+   "cfg": 0.3,
+   "tempo": 0.85
+  },
+  {
+   "id": "R15b",
+   "text": "Straight past the prince,",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.92
+  },
+  {
+   "id": "R16a",
+   "text": "into the blue room.",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "id": "R16b",
+   "text": "Purple.",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "id": "R16c",
+   "text": "Green.",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "id": "R17",
+   "text": "Wherever he passed, the candles went out.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.95
+  },
+  {
+   "id": "R18a",
+   "text": "And the guests who'd brushed against his robe,",
+   "ex": 0.6,
+   "cfg": 0.4
+  },
+  {
+   "id": "R18b",
+   "text": "started to cough.",
+   "ex": 0.75,
+   "cfg": 0.3,
+   "tempo": 0.9
+  },
+  {
+   "id": "R19a",
+   "text": "Orange.",
+   "ex": 0.5,
+   "cfg": 0.4,
+   "tempo": 0.92
+  },
+  {
+   "id": "R19b",
+   "text": "White.",
+   "ex": 0.5,
+   "cfg": 0.4,
+   "tempo": 0.92
+  },
+  {
+   "id": "R19c",
+   "text": "Violet.",
+   "ex": 0.5,
+   "cfg": 0.4,
+   "tempo": 0.92
+  },
+  {
+   "id": "R19d",
+   "text": "He never hurried.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.9
+  },
+  {
+   "id": "R19e",
+   "text": "Like he knew, nobody could run.",
+   "ex": 0.7,
+   "cfg": 0.3,
+   "tempo": 0.9
+  },
+  {
+   "id": "R20a",
+   "text": "Then he stepped into the black room.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.95
+  },
+  {
+   "id": "R20b",
+   "text": "My room.",
+   "ex": 0.8,
+   "cfg": 0.25,
+   "tempo": 0.85,
+   "takes": 3
+  },
+  {
+   "id": "R20c",
+   "text": "And stopped, beside the clock.",
+   "ex": 0.65,
+   "cfg": 0.3,
+   "tempo": 0.9
+  },
+  {
+   "id": "R21a",
+   "text": "The prince drew a dagger,",
+   "ex": 0.65,
+   "cfg": 0.35
+  },
+  {
+   "id": "R21b",
+   "text": "and went in after him.",
+   "ex": 0.6,
+   "cfg": 0.35
+  },
+  {
+   "id": "R21c",
+   "text": "Alone.",
+   "ex": 0.8,
+   "cfg": 0.25,
+   "tempo": 0.82,
+   "takes": 3
+  },
+  {
+   "id": "R22",
+   "text": "I was hiding behind the clock.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.92
+  },
+  {
+   "id": "R23",
+   "text": "I saw everything.",
+   "ex": 0.85,
+   "cfg": 0.25,
+   "tempo": 0.85,
+   "takes": 3
+  },
+  {
+   "id": "R24",
+   "text": "Part three.",
+   "ex": 0.6,
+   "cfg": 0.35,
+   "tempo": 0.9
+  }
+ ]
+}

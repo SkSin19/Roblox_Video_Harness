@@ -1,0 +1,814 @@
+{
+ "format": "short",
+ "tag": "THE SEVENTH ROOM · PART 2",
+ "end_title": [
+  "PART 3",
+  "THE SEVENTH ROOM"
+ ],
+ "grade": "horror",
+ "vignette": 0.55,
+ "grain": 4.5,
+ "voice_fx": "narrator",
+ "caption": {
+  "size": 82,
+  "color": [
+   255,
+   255,
+   255
+  ],
+  "stroke": 9,
+  "y": 1290,
+  "max_words": 3,
+  "uppercase": true,
+  "emph_scale": 1.22,
+  "emph_color": null
+ },
+ "beds": {
+  "eerie": 0.2,
+  "drone": 0.06
+ },
+ "layers": {
+  "walla": 0.16,
+  "music": 0.15
+ },
+ "exterior": [],
+ "lines": [
+  {
+   "id": "R01",
+   "shots": [
+    [
+     "S01",
+     null
+    ]
+   ],
+   "pause": 0.35,
+   "emph": [
+    "shut"
+   ],
+   "sfx": [
+    [
+     "boom",
+     "shut",
+     -0.05,
+     1.0
+    ]
+   ],
+   "shake": "shut",
+   "layer": [
+    [
+     "music",
+     "on",
+     0,
+     -0.1
+    ],
+    [
+     "walla",
+     "on",
+     0,
+     -0.1
+    ]
+   ]
+  },
+  {
+   "id": "R02",
+   "shots": [
+    [
+     "S02",
+     null
+    ]
+   ],
+   "pause": 0.6,
+   "emph": [
+    "1001",
+    "one"
+   ],
+   "sfx": [
+    [
+     "riser",
+     "1001",
+     -2.5,
+     0.9
+    ],
+    [
+     "stinger",
+     "1001",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R03",
+   "shots": [
+    [
+     "S03",
+     null
+    ]
+   ],
+   "pause": 0.25,
+   "emph": [
+    "taller"
+   ]
+  },
+  {
+   "id": "R04",
+   "shots": [
+    [
+     "S04",
+     null
+    ]
+   ],
+   "pause": 0.25,
+   "emph": [
+    "burial"
+   ]
+  },
+  {
+   "id": "R05",
+   "shots": [
+    [
+     "S05",
+     null
+    ]
+   ],
+   "pause": 0.3,
+   "emph": [
+    "corpse"
+   ],
+   "sfx": [
+    [
+     "heart",
+     "corpse",
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R06a",
+   "shots": [
+    [
+     "S06",
+     null
+    ]
+   ],
+   "pause": 0.12
+  },
+  {
+   "id": "R06b",
+   "shots": [
+    [
+     "S06@1.4",
+     null
+    ]
+   ],
+   "pause": 0.45,
+   "emph": [
+    "red"
+   ],
+   "sfx": [
+    [
+     "heart",
+     "red",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R07a",
+   "shots": [
+    [
+     "S07L",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "musicians"
+   ]
+  },
+  {
+   "id": "R07",
+   "shots": [
+    [
+     "S07L@1.99",
+     null
+    ]
+   ],
+   "pause": 0.55,
+   "emph": [
+    "died"
+   ],
+   "layer": [
+    [
+     "music",
+     "off",
+     "died",
+     0
+    ],
+    [
+     "walla",
+     "off",
+     "died",
+     0
+    ]
+   ]
+  },
+  {
+   "id": "R08",
+   "shots": [
+    [
+     "S08",
+     null
+    ],
+    [
+     "S08b",
+     "glass"
+    ]
+   ],
+   "pause": 0.45,
+   "emph": [
+    "glass"
+   ],
+   "sfx": [
+    [
+     "glass",
+     "glass",
+     0.05,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R09",
+   "shots": [
+    [
+     "S09",
+     null
+    ]
+   ],
+   "pause": 0.3,
+   "emph": [
+    "red"
+   ]
+  },
+  {
+   "id": "R10",
+   "shots": [
+    [
+     "S10",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "pale"
+   ]
+  },
+  {
+   "id": "R10b",
+   "shots": [
+    [
+     "S10b",
+     null
+    ]
+   ],
+   "pause": 0.2,
+   "emph": [
+    "rage"
+   ]
+  },
+  {
+   "id": "R11",
+   "shots": [
+    [
+     "S11",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "dares"
+   ],
+   "sfx": [
+    [
+     "boom",
+     "dares",
+     0,
+     0.6
+    ]
+   ],
+   "shake": "dares"
+  },
+  {
+   "id": "R12",
+   "shots": [
+    [
+     "S12",
+     null
+    ]
+   ],
+   "pause": 0.4,
+   "emph": [
+    "mask"
+   ],
+   "sfx": [
+    [
+     "steps",
+     "grab",
+     0.1,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R13",
+   "shots": [
+    [
+     "S13",
+     null
+    ]
+   ],
+   "pause": 0.2,
+   "emph": [
+    "thousand"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R13b",
+   "shots": [
+    [
+     "S13b",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "nobody"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R13c",
+   "shots": [
+    [
+     "S12x@0.6",
+     null
+    ]
+   ],
+   "pause": 0.45,
+   "emph": [
+    "dared"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R14",
+   "shots": [
+    [
+     "S14",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "walking"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R15a",
+   "shots": [
+    [
+     "S14@1.6",
+     null
+    ]
+   ],
+   "pause": 0.12,
+   "tick": true
+  },
+  {
+   "id": "R15b",
+   "shots": [
+    [
+     "S15",
+     null
+    ]
+   ],
+   "pause": 0.2,
+   "emph": [
+    "past"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R16a",
+   "shots": [
+    [
+     "S16_1",
+     null
+    ]
+   ],
+   "pause": 0.1,
+   "emph": [
+    "blue"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R16b",
+   "shots": [
+    [
+     "S16_2",
+     null
+    ]
+   ],
+   "pause": 0.1,
+   "emph": [
+    "purple"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R16c",
+   "shots": [
+    [
+     "S16_3",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "green"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.8
+    ]
+   ]
+  },
+  {
+   "id": "R17",
+   "shots": [
+    [
+     "S17",
+     null
+    ]
+   ],
+   "pause": 0.3,
+   "emph": [
+    "out"
+   ],
+   "sfx": [
+    [
+     "candle",
+     "passed",
+     0,
+     0.8
+    ],
+    [
+     "candle",
+     "candles",
+     0,
+     0.8
+    ],
+    [
+     "candle",
+     "out",
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R18a",
+   "shots": [
+    [
+     "S18",
+     null
+    ]
+   ],
+   "pause": 0.1,
+   "emph": [
+    "robe"
+   ]
+  },
+  {
+   "id": "R18b",
+   "shots": [
+    [
+     "S18b",
+     null
+    ]
+   ],
+   "pause": 0.35,
+   "emph": [
+    "cough"
+   ],
+   "sfx": [
+    [
+     "cough",
+     "cough",
+     0.1,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R19a",
+   "shots": [
+    [
+     "S19_4",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "orange"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R19b",
+   "shots": [
+    [
+     "S19_5",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "white"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R19c",
+   "shots": [
+    [
+     "S19_6",
+     null
+    ]
+   ],
+   "pause": 0.25,
+   "emph": [
+    "violet"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     -0.12,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R19d",
+   "shots": [
+    [
+     "S19b",
+     null
+    ]
+   ],
+   "pause": 0.2,
+   "emph": [
+    "hurried"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "R19e",
+   "shots": [
+    [
+     "S19c",
+     null
+    ]
+   ],
+   "pause": 0.4,
+   "emph": [
+    "run"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R20a",
+   "shots": [
+    [
+     "S20",
+     null
+    ]
+   ],
+   "pause": 0.25,
+   "emph": [
+    "black"
+   ],
+   "tick": true,
+   "sfx": [
+    [
+     "gclock",
+     0,
+     0,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R20b",
+   "shots": [
+    [
+     "S20b",
+     null
+    ]
+   ],
+   "pause": 0.3,
+   "emph": [
+    "my"
+   ],
+   "sfx": [
+    [
+     "heart",
+     "my",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R20c",
+   "shots": [
+    [
+     "S20c",
+     null
+    ]
+   ],
+   "pause": 0.4,
+   "emph": [
+    "clock"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R21a",
+   "shots": [
+    [
+     "S21",
+     null
+    ]
+   ],
+   "pause": 0.15,
+   "emph": [
+    "dagger"
+   ],
+   "sfx": [
+    [
+     "shing",
+     "dagger",
+     -0.25,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "R21b",
+   "shots": [
+    [
+     "S21b",
+     null
+    ]
+   ],
+   "pause": 0.2,
+   "sfx": [
+    [
+     "steps",
+     0,
+     0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "id": "R21c",
+   "shots": [
+    [
+     "S21c",
+     null
+    ]
+   ],
+   "pause": 0.6,
+   "emph": [
+    "alone"
+   ],
+   "sfx": [
+    [
+     "toll",
+     "alone",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "id": "R22",
+   "shots": [
+    [
+     "S22",
+     null
+    ]
+   ],
+   "pause": 0.25,
+   "emph": [
+    "hiding"
+   ],
+   "tick": true
+  },
+  {
+   "id": "R23",
+   "shots": [
+    [
+     "S23",
+     null
+    ]
+   ],
+   "pause": 0.5,
+   "emph": [
+    "everything"
+   ],
+   "sfx": [
+    [
+     "stinger",
+     "everything",
+     0,
+     1.0
+    ]
+   ],
+   "flash": "everything"
+  },
+  {
+   "id": "R24",
+   "shots": [],
+   "pause": 1.6,
+   "end_card": true,
+   "sfx": [
+    [
+     "toll",
+     0,
+     0,
+     0.8
+    ]
+   ]
+  }
+ ]
+}

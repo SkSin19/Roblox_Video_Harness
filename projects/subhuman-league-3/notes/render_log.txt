@@ -1,0 +1,70 @@
+total 52.39s, 20 shots
+    0.00-  1.86 (1.86) U01
+    1.86-  3.30 (1.44) U02
+    3.30-  6.48 (3.18) U03
+    6.48-  8.58 (2.10) U04
+    8.58- 12.92 (4.34) U05
+   12.92- 16.52 (3.60) U06
+   16.52- 20.44 (3.92) U07
+   20.44- 22.01 (1.57) U08
+   22.01- 23.57 (1.56) U08@1.5
+   23.57- 26.35 (2.78) U09
+   26.35- 28.53 (2.18) U10
+   28.53- 30.25 (1.72) U11
+   30.25- 33.13 (2.88) U12
+   33.13- 35.39 (2.26) U13
+   35.39- 38.55 (3.16) U14
+   38.55- 41.01 (2.46) U15
+   41.01- 44.41 (3.40) U16
+   44.41- 46.47 (2.06) U17
+   46.47- 49.01 (2.54) U18
+   49.01- 52.39 (3.38) U19
+under-voice duck: -4.0 dB on music/beds/SFX for 93% of the reel
+  duck   1.89s -10.6 dB
+  duck   2.85s -10.5 dB
+  duck   3.17s -10.8 dB
+  duck   4.29s -11.4 dB
+  duck  16.42s -11.4 dB
+  duck  21.19s  -3.3 dB
+  duck  22.60s  -4.2 dB
+  duck  23.17s -11.2 dB
+  duck  23.42s -10.8 dB
+  duck  24.03s  -3.5 dB
+  duck  24.29s  -5.7 dB
+  duck  32.80s -11.3 dB
+  duck  32.94s -10.6 dB
+  duck  35.45s  -7.0 dB
+  duck  35.87s  -6.4 dB
+  duck  38.20s  -6.2 dB
+  duck  39.27s -11.4 dB
+  duck  39.78s -10.1 dB
+  duck  40.57s -11.7 dB
+  duck  40.92s -11.3 dB
+  duck  46.37s  -5.5 dB
+  duck  46.46s  -5.5 dB
+  duck  47.70s  -9.8 dB
+  duck  47.89s -10.8 dB
+  duck  48.47s -11.9 dB
+  duck  49.00s -10.2 dB
+  duck  50.34s -10.8 dB
+voice above music/beds/SFX while talking: 10.2 dB (median, speech band)
+audio done
+frame 0/1571
+frame 150/1571
+frame 300/1571
+frame 450/1571
+frame 600/1571
+frame 750/1571
+frame 900/1571
+frame 1050/1571
+frame 1200/1571
+frame 1350/1571
+frame 1500/1571
+wrote projects\subhuman-league-3\out\final.mp4 1571 frames; contact sheet projects\subhuman-league-3\out\_contact_short.jpg
+[vost#0:0/rawvideo @ 000001b0a7638280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 000001b0a75a4380] Error muxing a packet
+[out#0/rawvideo @ 000001b0a75a4380] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 000001b0a75a4380] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 000001b0a75a4380] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 000001b0a75a4380] Error closing file: Broken pipe

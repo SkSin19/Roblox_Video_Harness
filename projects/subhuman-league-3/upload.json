@@ -1,0 +1,48 @@
+{
+  "youtube_shorts": {
+    "settings": "Schedule: Part 1 on Day 1, Part 2 on Day 2, Part 3 on Day 3, at the same evening time each day. The full video goes on Day 4 (YouTube only).\nAudience: No, it's not made for kids\nAltered or synthetic content: Yes (AI voice)\nCategory: Comedy\nPlaylist: The Sub-Human League (create it on Day 1 and add every part)\nThumbnail: ../../thumbnails/shorts/partN_thumb.jpg\nRelated video: Part 1 none, then Part 2. Part 2 -> Part 1, then Part 3. Part 3 -> Part 2. Once the full video is live, point all three at it.",
+    "parts": [
+      {
+        "n": 1,
+        "title": "The Weakest Villain Alive Tries to Rob a Store (Part 1)",
+        "description": "In this world, 1% of people are born with superpowers. Their powers make them weaker than a house cat. Nobody told them that.\n\nLord Havoc, the most feared villain in the city, needs three full minutes to lift one dollar. Then the city's number one hero arrives… at two inches a minute.\n\nPart 1 of 3 · The Sub-Human League\nAn original Roblox comedy series. Narration and character voices are AI-generated.\n\n#shorts #roblox #robloxcomedy #robloxstory #superheroes",
+        "tags": "roblox comedy, roblox story, sub-human league, roblox superheroes, roblox villain, funny roblox, roblox animation, superhero parody, weakest villain, comedy shorts, roblox funny moments, roblox shorts",
+        "pinned_comment": "What would YOUR useless superpower be? 👇 Part 2 is tomorrow."
+      },
+      {
+        "n": 2,
+        "title": "The Slowest Punch in Superhero History (Part 2)",
+        "description": "The weakest villain versus the slowest hero. The whole city holds its breath, mostly out of second-hand embarrassment.\n\nDoomsday Meteor Fist misses completely. Glacier Strike needs about forty-five business seconds to land. Then the ground starts to shake… General Gravity has arrived.\n\nPart 2 of 3 · The Sub-Human League\nAn original Roblox comedy series. Narration and character voices are AI-generated.\n\n#shorts #roblox #robloxcomedy #robloxstory #superheroes",
+        "tags": "roblox comedy, roblox story, sub-human league, roblox superheroes, roblox fight, funny roblox, roblox animation, superhero parody, slowest punch, comedy shorts, roblox funny moments, roblox shorts",
+        "pinned_comment": "Havoc vs Velocity: who actually won that fight? 😂 Part 3 is tomorrow."
+      },
+      {
+        "n": 3,
+        "title": "Two Superheroes Team Up… and Lose to a Kid (Part 3)",
+        "description": "General Gravity blocks the grocery store doors. Sworn enemies Havoc and Velocity join forces for their combined ultimate: Titan Heave. He doesn't move one stud.\n\nThen a kid walks up and taps him once.\n\nPart 3 of 3 · The Sub-Human League\nAn original Roblox comedy series. Narration and character voices are AI-generated.\n\n#shorts #roblox #robloxcomedy #robloxstory #superheroes",
+        "tags": "roblox comedy, roblox story, sub-human league, roblox superheroes, team up, funny roblox, roblox animation, superhero parody, plot twist, comedy shorts, roblox funny moments, roblox shorts",
+        "pinned_comment": "Which hero should join the League next? Drop your worst superpower idea 👇"
+      }
+    ]
+  },
+  "instagram_reels": {
+    "settings": "Schedule: Part 1 on Day 1, Part 2 on Day 2, Part 3 on Day 3, at the same evening time each day. There is no full video on Instagram.\nAI label: turn on \"AI info\" (the voices are AI-generated)\nCover: ../../thumbnails/shorts/partN_thumb.jpg (Edit cover > Add from camera roll)\nAudio name: rename \"Original audio\" to \"The Sub-Human League\"\nAlso share to Feed: on\nFirst comment: post it right after the Reel goes live and pin it.\nAfter all 3 are up, add them to a Series or a Highlight named The Sub-Human League.",
+    "parts": [
+      {
+        "n": 1,
+        "caption": "The most feared villain in the city needs 3 full minutes to lift one dollar 💀\n\nIn this world, 1% of people have superpowers. Their powers make them weaker than a house cat. Nobody told them that.\n\nPart 1 of 3 · The Sub-Human League. Follow so you don't miss Part 2.\nOriginal Roblox comedy series. Voices are AI-generated.\n\n#roblox #robloxcomedy #superheroes #funnyreels #animation",
+        "first_comment": "What would YOUR useless superpower be? 👇"
+      },
+      {
+        "n": 2,
+        "caption": "The slowest punch in superhero history 🐌👊\n\nThe weakest villain vs the slowest hero. Glacier Strike needs about 45 business seconds to land… and then the ground starts to shake.\n\nPart 2 of 3 · The Sub-Human League. Part 3 drops tomorrow.\nOriginal Roblox comedy series. Voices are AI-generated.\n\n#roblox #robloxcomedy #superheroes #funnyreels #animation",
+        "first_comment": "Havoc vs Velocity: who actually won that fight? 😂"
+      },
+      {
+        "n": 3,
+        "caption": "Two sworn enemies team up for their ultimate move… and lose to a kid 😭\n\nGeneral Gravity blocks the store doors. Titan Heave doesn't move him one stud. Then a kid taps him once.\n\nPart 3 of 3 · The Sub-Human League. Catch Parts 1 and 2 on my profile.\nOriginal Roblox comedy series. Voices are AI-generated.\n\n#roblox #robloxcomedy #superheroes #funnyreels #animation",
+        "first_comment": "Which hero should join the League next? Drop your worst superpower idea 👇"
+      }
+    ]
+  }
+}

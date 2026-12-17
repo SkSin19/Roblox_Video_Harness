@@ -1,0 +1,58 @@
+total 47.92s, 19 shots
+    0.00-  3.89 (3.89) T01
+    3.89-  5.78 (1.89) T02
+    5.78-  7.82 (2.04) T03
+    7.82- 10.25 (2.43) T04
+   10.25- 12.16 (1.91) T05
+   12.16- 14.16 (2.00) T06
+   14.16- 15.67 (1.51) T07
+   15.67- 17.62 (1.95) T08
+   17.62- 20.62 (3.00) T09
+   20.62- 22.65 (2.03) T10
+   22.65- 26.98 (4.33) T11
+   26.98- 29.22 (2.24) T12
+   29.22- 30.74 (1.52) T13
+   30.74- 33.58 (2.84) T14
+   33.58- 36.77 (3.19) T15
+   36.77- 38.45 (1.68) T16
+   38.45- 42.14 (3.69) T17
+   42.14- 45.30 (3.16) T18
+   45.30- 47.92 (2.62) T19
+under-voice duck: -4.0 dB on music/beds/SFX for 95% of the reel
+  duck   9.49s -10.8 dB
+  duck  10.23s  -7.4 dB
+  duck  10.63s  -3.8 dB
+  duck  14.02s  -8.7 dB
+  duck  15.57s -10.2 dB
+  duck  16.62s -11.8 dB
+  duck  17.49s -11.7 dB
+  duck  27.63s  -5.5 dB
+  duck  29.18s -10.6 dB
+  duck  30.54s -10.8 dB
+  duck  33.46s -11.2 dB
+  duck  34.50s -11.6 dB
+  duck  34.80s -11.5 dB
+  duck  38.36s -10.6 dB
+  duck  42.02s  -8.9 dB
+  duck  45.17s -10.5 dB
+  duck  46.03s  -9.6 dB
+voice above music/beds/SFX while talking: 10.6 dB (median, speech band)
+audio done
+frame 0/1437
+frame 150/1437
+frame 300/1437
+frame 450/1437
+frame 600/1437
+frame 750/1437
+frame 900/1437
+frame 1050/1437
+frame 1200/1437
+frame 1350/1437
+wrote projects\subhuman-league-2\out\final.mp4 1437 frames; contact sheet projects\subhuman-league-2\out\_contact_short.jpg
+[vost#0:0/rawvideo @ 000002070909bf00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 00000207090075c0] Error muxing a packet
+[out#0/rawvideo @ 00000207090075c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 00000207090075c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 00000207090075c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 00000207090075c0] Error closing file: Broken pipe

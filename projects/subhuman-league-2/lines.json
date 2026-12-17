@@ -1,0 +1,93 @@
+{
+ "ref": "voices/adam_high_ref.wav",
+ "ex": 0.6,
+ "cfg": 0.5,
+ "temp": 0.8,
+ "takes": 2,
+ "lines": [
+  {
+   "id": "B01",
+   "text": "The weakest villain versus the slowest hero. The whole city holds its breath."
+  },
+  {
+   "id": "B02",
+   "text": "Mostly out of second-hand embarrassment."
+  },
+  {
+   "id": "B03",
+   "text": "Lord Havoc prepares his ultimate attack."
+  },
+  {
+   "id": "B04",
+   "text": "Doomsday... Meteor... Fist!",
+   "ref": "voices/havoc_ref.wav",
+   "ex": 0.8,
+   "cfg": 0.4,
+   "takes": 3
+  },
+  {
+   "id": "B05",
+   "text": "He misses. Completely."
+  },
+  {
+   "id": "B06",
+   "text": "And his cape gets caught on the chip rack."
+  },
+  {
+   "id": "B07",
+   "text": "Velocity sees his opening."
+  },
+  {
+   "id": "B08",
+   "text": "Glacier... Strike!",
+   "ref": "voices/velocity_ref.wav",
+   "ex": 0.8,
+   "cfg": 0.4,
+   "takes": 3
+  },
+  {
+   "id": "B09",
+   "text": "In approximately forty-five business seconds, that punch will mildly inconvenience Havoc's shoulder."
+  },
+  {
+   "id": "B11",
+   "text": "The cashier sighs, grabs a broom, and sweeps around them like two stray raccoons."
+  },
+  {
+   "id": "B12",
+   "text": "Then, the ground starts to shake."
+  },
+  {
+   "id": "B13",
+   "text": "And it's not coming from them."
+  },
+  {
+   "id": "B14",
+   "text": "Every hero and villain in the city knows that sound."
+  },
+  {
+   "id": "B15",
+   "text": "General Gravity. The city's only S-tier threat."
+  },
+  {
+   "id": "B16",
+   "text": "Attention, civilians!",
+   "ref": "voices/gravity_ref.wav",
+   "ex": 0.8,
+   "cfg": 0.4,
+   "takes": 3
+  },
+  {
+   "id": "B17",
+   "text": "His power? Anti-balance. He can't even stand up on flat ground."
+  },
+  {
+   "id": "B18",
+   "text": "And he's rolling straight for the store. At three miles an hour."
+  },
+  {
+   "id": "B19",
+   "text": "Part three."
+  }
+ ]
+}
